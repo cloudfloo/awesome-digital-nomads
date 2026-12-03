@@ -52,6 +52,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [Budget Your Trip](https://www.budgetyourtrip.com/) - Crowd-sourced average daily travel costs by destination and travel style, drawn from tens of thousands of travelers.
 - [ReloMap](https://relomap.app/) - Compares cost of living, taxes, and safety across 200+ destinations, with a tax calculator and visa guides.
 - [WanderGrade](https://wandergrade.com/) - Grades roughly 155 countries A+ to F on cost of living, safety, weather, and flight cost, free with no signup required.
+- [AffordWhere](https://affordwhere.com/) - Shows take-home pay after local tax and the salary one person needs to live comfortably in 250 cities across 45 countries, free with no sign-up.
 
 ## Banking & Money Transfer
 
