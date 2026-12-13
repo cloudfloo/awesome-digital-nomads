@@ -195,7 +195,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [FoundRole](https://www.foundrole.com/) - Free job-search tool pairing an hourly-updated board and remote filters with a kanban application tracker.
 - [Real Job Work From Home](https://realjobworkfromhome.com/) - Remote job board with free browsing, employment-type and salary-listed filters, and employer application links.
 - [RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs) - Remote and at-home robot-training gigs (filming everyday tasks for AI training, remote robot teleoperation), filtered by the countries each accepts, with posted pay.
-- [HeyRole](https://heyrole.ai/) - Remote job board with free public browsing, location filters and original posting links; eligibility depends on each role.
+- [remoteYes](https://remoteyes.io/) - Free remote job board with country filters and links to original job postings so applicants can check location requirements.
 
 ## Workspaces
 
