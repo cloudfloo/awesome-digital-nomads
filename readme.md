@@ -107,6 +107,8 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [Residency Radar](https://residencyradar.org/) - Free reference for residency and citizenship rules in 163 countries, with source-cited program comparisons (digital nomad, investment, retirement, work) and a public weekly changelog.
 - [Europe Digital Nomad Visa Income Ladder 2026](https://nomadwish.com/europe-digital-nomad-visa-income-2026/) - Dated table of the monthly and annual income floors for the Spain, Portugal, Greece, Croatia, Malta, Italy, and Estonia digital nomad visas, noting which use gross or net income.
 
+- [VisaPhotos](https://visaphotos.fly.dev/) - Free visa photo compliance checker for 110+ countries: upload a portrait, pick the destination, and get an ICAO-aligned photo with the right size, DPI, and background before applying.
+
 ## Trip Planning
 
 - [IndepAI Nomad Planner](https://indepai.app/tools/geo-arbitrage) - Plans multi-city moves around visa limits and shows how each stop changes your cost of living and financial-independence date. From the maintainers of this list.
