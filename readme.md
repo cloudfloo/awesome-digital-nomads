@@ -240,6 +240,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [The Professional Hobo](https://www.theprofessionalhobo.com/) - Nora Dunn's blog on funding a full-time travel life, running since 2006.
 - [Nomadic Notes](https://www.nomadicnotes.com/) - James Clark's slow-travel and rail blog with destination write-ups from Southeast Asia.
 - [Zero to Travel](https://www.zerototravel.com/) - Jason Moore's podcast on long-term travel and remote living, publishing since 2013.
+- [NomadicWade](https://www.nomadicwade.com/) - Blog by a middle-aged solo digital nomad, with honest musings from about a decade on the road and 50+ countries.
 
 ## Contributing
 
