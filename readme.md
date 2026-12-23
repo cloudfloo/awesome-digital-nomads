@@ -41,8 +41,9 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [YNAB](https://www.ynab.com/) - Zero-based budgeting app built around assigning every unit of money a job, usable with whatever currency you set.
 - [CAGR Calculator](https://nutilz.com/cagr-calculator) - Free browser tool that computes compound annual growth rate from a start value, end value, and holding period, useful for comparing brokerage or portfolio returns across different currencies and time horizons without a spreadsheet.
 - [Nomad Budget](https://nomadbudget.rubeeks.co/) - Multi-currency expense tracker for iPhone that gives each country you stay in its own wallet in its local currency, keeps each entry at the exchange rate of the day it was paid, and plots your route and country costs on a 3D globe.
+- [Coast FIRE Calculator at Age 35](https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/coast-fire-calculator-age-35/) - Free browser calculator that estimates the Coast FIRE number needed at age 35 for investments to grow to a retirement target without further contributions.
 
-## Cost of Living Data
+ ## Cost of Living Data
 
 - [IndepAI City Data](https://indepai.app/cities) - Cost-of-living data for 11,400+ cities tied directly to FIRE math: see what your savings buy in each city. From the maintainers of this list.
 - [Numbeo](https://www.numbeo.com/cost-of-living/) - Crowd-sourced database of prices, rent, and quality-of-life indices for thousands of cities, with side-by-side comparisons.
