@@ -223,6 +223,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [Backblaze](https://www.backblaze.com/) - Unlimited cloud backup for laptops plus S3-compatible object storage for larger archives.
 - [Pacsafe](https://pacsafe.com/) - Anti-theft backpacks, bags, and travel accessories with cut-resistant straps and lockable zippers.
 - [Screen-share pointer checklist](https://light-tracer.com/laser-pointer-screen-share-zoom-teams/) - Five checks for confirming that remote attendees can see the detail a presenter points to in Zoom or Teams.
+- [WattSizeLab](https://wattsizelab.com/) - Free off-grid solar, inverter, and portable power station sizing calculator for vanlife and mobile remote-work setups, backed by an open CC0-1.0 LiFePO4 station specs dataset.
 
 ## Language Learning
 
