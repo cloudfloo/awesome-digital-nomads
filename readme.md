@@ -132,6 +132,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [12Go](https://12go.asia/) - Booking platform for trains, buses, ferries, and transfers, with deep coverage across Southeast Asia.
 - [Flare](https://flareflights.com/) - Flight-deal alerts for iPhone and Android that flag fares at least 30% below their usual route price, mostly from European airports, with free web pages listing current deals by departure city and destination.
 - [Mubboo Flights](https://mubboo.flights/) - Travel comparison platform for flights, hotels and car rentals, with destination guides, tours and attraction tickets.
+- [Farside Where Can I Go?](https://farside.earth/go/) - Map of every country with a direct flight from your city, sorted by what your passport needs to enter. Free, no sign-up.
 
 ## Accommodation
 
