@@ -42,6 +42,8 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [CAGR Calculator](https://nutilz.com/cagr-calculator) - Free browser tool that computes compound annual growth rate from a start value, end value, and holding period, useful for comparing brokerage or portfolio returns across different currencies and time horizons without a spreadsheet.
 - [Nomad Budget](https://nomadbudget.rubeeks.co/) - Multi-currency expense tracker for iPhone that gives each country you stay in its own wallet in its local currency, keeps each entry at the exchange rate of the day it was paid, and plots your route and country costs on a 3D globe.
 
+- [Elegant Life Discount Calculator](https://elegantlifeguides.com/calculators/discount-calculator.html) - Free browser calculator that works out sale prices and savings from single or stacked percentage discounts for everyday purchases abroad.
+
 ## Cost of Living Data
 
 - [IndepAI City Data](https://indepai.app/cities) - Cost-of-living data for 11,400+ cities tied directly to FIRE math: see what your savings buy in each city. From the maintainers of this list.
