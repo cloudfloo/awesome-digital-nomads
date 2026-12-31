@@ -41,6 +41,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [YNAB](https://www.ynab.com/) - Zero-based budgeting app built around assigning every unit of money a job, usable with whatever currency you set.
 - [CAGR Calculator](https://nutilz.com/cagr-calculator) - Free browser tool that computes compound annual growth rate from a start value, end value, and holding period, useful for comparing brokerage or portfolio returns across different currencies and time horizons without a spreadsheet.
 - [Nomad Budget](https://nomadbudget.rubeeks.co/) - Multi-currency expense tracker for iPhone that gives each country you stay in its own wallet in its local currency, keeps each entry at the exchange rate of the day it was paid, and plots your route and country costs on a 3D globe.
+- [Otter Ledger](https://otter-books-app.apps.grok.bot) - Local-first ledger for freelancers paid in USDC/USDT that matches incoming payments on Base, Ethereum, Arbitrum, Optimism, Polygon and Solana against invoices and exports PDF, CSV and Excel records. Free demo and 3 formal invoices; Pro lifetime 5.99 USDC on Base.
 
 ## Cost of Living Data
 
