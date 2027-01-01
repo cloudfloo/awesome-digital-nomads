@@ -119,6 +119,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [Travellagio](https://travellagio.com/) - Live flight price comparison across 44 destinations, paired with visa requirements, budget breakdowns, and seasonal guides for each one -- useful for planning a nomad route around visa windows and cost.
 - [chinamapbook](https://chinamapbook.com/) - Free China sightseeing map for saving sights, food and notes into a personal PDF book that works offline after download.
 - [CityWhen](https://citywhen.allsbai.com/) - Free hotel date checker that matches stays with city events and public holidays, including regional and substitute dates, and compares nearby weeks.
+- [Guangdong Local Travel](https://travel.guangdonglocal.com/travel-guides/) - Free English-language guides to Guangzhou and Guangdong covering Cantonese food, wholesale markets, visa-free entry and payments, with prices and Chinese names; useful when planning a China leg without a tour.
 
 ## Flights & Transport
 
